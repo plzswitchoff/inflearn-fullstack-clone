@@ -8,7 +8,7 @@ const queryClient = new QueryClient();
 export default function Providers({ children }: React.PropsWithChildren) {
   return (
     <JotaiProvider>
-      <QueryClientProvider client={queryClient}>{childern}</QueryClientProvider>
+      <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
     </JotaiProvider>
   );
 }
